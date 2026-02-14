@@ -1,0 +1,32 @@
+Feature
+Item_Weight
+Item_Visibility
+Item_MRP
+Outlet_Age
+Visibility_Ratio
+Price_Per_Weight
+Item_Avg_Sales
+Item_Sales_Std
+Item_Outlet_Count
+Outlet_Avg_Sales
+Outlet_Sales_Std
+Outlet_Item_Count
+Item_Outlet_Type_Mean
+MRP_Location_Mean
+Outlet_Combo_Mean
+Item_ID_Encoded
+Outlet_ID_Encoded
+Outlet_Size_Encoded
+Location_Type_Encoded
+Item_Fat_Content_Non-Edible
+Item_Fat_Content_Regular
+Item_Type_Combined_Food
+Item_Type_Combined_Non-Consumable
+Outlet_Type_Supermarket Type1
+Outlet_Type_Supermarket Type2
+Outlet_Type_Supermarket Type3
+Item_MRP_Bins_Economy
+Item_MRP_Bins_Mid-Range
+Item_MRP_Bins_Premium
+Outlet_Age_Bin_Established
+Outlet_Age_Bin_Mature

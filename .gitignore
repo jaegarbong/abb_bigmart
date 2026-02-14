@@ -1,0 +1,11 @@
+
+*.pdf
+*.txt
+Rough
+
+``
+# Python
+__pycache__/
+*.py[cod]
+.Python
+*.ipynb_checkpoints/
