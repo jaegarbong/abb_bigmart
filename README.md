@@ -122,14 +122,6 @@ See `3_model_training.ipynb` for details.
 
 ---
 
-## Notes
-
-- No ensemble models used
-- Focus on experimentation and comparison
-- Structured for technical review
-
----
-
 ## Author
 
 Jayit Ghosh
