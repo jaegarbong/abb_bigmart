@@ -113,29 +113,6 @@ Paths are configured relative to project root.
 
 ---
 
-## Reproducibility
-
-- Random seeds where applicable
-- Stored intermediate datasets
-- Persisted trained models
-- Versioned outputs
-
-Ensures consistent experimentation.
-
----
-
-## Design Philosophy
-
-- Simple, readable code
-- Minimal abstraction
-- No unnecessary design patterns
-- Clear pipeline separation
-- Interview-friendly structure
-
-Focus on correctness and transparency.
-
----
-
 ## Results
 
 Model performance is evaluated during training.

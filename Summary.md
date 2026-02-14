@@ -2,7 +2,7 @@
 
 **Candidate:** Jayit Ghosh  
 **Competition:** Analytics Vidhya BigMart Sales 
-**Final Score:** 1150.41 RMSE | Rank: #938  
+**Final Score:** 1150.41 RMSE | Rank: rgb(51, 153, 63)  
 **Model:** CatBoost Regressor with K-Fold Aggregations
 
 ---
@@ -121,4 +121,5 @@ Implemented 5-fold cross-validation for all target-based aggregations:
 
 ---
 
-**Code Repository:** https://github.com/jaegarbong/abb_bigmart
+**Code Repository** <br>
+https://github.com/jaegarbong/abb_bigmart
